@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog — Code Caliper (reference)</title>
+    <meta
+      name="description"
+      content="Engineering notes from the Code Caliper team — performance budgets, regression guards, and shipping code within spec."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="../ccBranding/exports/svg/favicon.svg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <!-- ===== Navigation ===== -->
+    <header class="nav" id="top">
+      <div class="container nav__inner">
+        <a
+          href="index.html#top"
+          class="nav__brand"
+          aria-label="Code Caliper home"
+        >
+          <img
+            src="../ccBranding/exports/svg/logo-horizontal-for-light-bg.svg"
+            alt="Code Caliper"
+            class="nav__logo"
+          />
+        </a>
+        <nav class="nav__links" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="index.html#workflow">How it works</a>
+          <a href="index.html#pricing">Pricing</a>
+          <a href="index.html#docs">Docs</a>
+          <a href="blog.html">Blog</a>
+        </nav>
+        <div class="nav__actions">
+          <a href="#" class="btn btn--ghost">Sign in</a>
+          <a href="index.html#cta" class="btn btn--primary">Start free</a>
+        </div>
+        <button
+          class="nav__toggle"
+          id="navToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="nav__mobile" id="navMobile" aria-label="Mobile">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#workflow">How it works</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#docs">Docs</a>
+        <a href="blog.html">Blog</a>
+        <a href="index.html#cta" class="btn btn--primary btn--block"
+          >Start free</a
+        >
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===== Page hero ===== -->
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">The Caliper blog</span>
+          <h1>Notes on shipping <span class="grad">within spec</span></h1>
+          <p>
+            Engineering write-ups on performance budgets, regression guards, and
+            the craft of keeping fast software fast.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== Posts ===== -->
+      <section class="blog">
+        <div class="container">
+          <!-- Featured -->
+          <a class="post-featured" href="#">
+            <div class="post-featured__media" aria-hidden="true"></div>
+            <div class="post-featured__body">
+              <span class="post-meta"
+                ><span class="post-tag">Featured</span> · June 18, 2026 · 8 min
+                read</span
+              >
+              <h2>Performance budgets that teams actually keep</h2>
+              <p>
+                A budget nobody enforces is just a wish. Here's how we wire
+                measurement straight into CI so drift gets caught at the pull
+                request — before it ever reaches production — and why a moving
+                baseline beats a fixed number.
+              </p>
+              <span class="post__more">Read article →</span>
+            </div>
+          </a>
+
+          <!-- Grid -->
+          <div class="posts">
+            <a class="post" href="#">
+              <div class="post__media post__media--a" aria-hidden="true"></div>
+              <div class="post__body">
+                <span class="post-meta"
+                  ><span class="post-tag">Performance</span> · June 9</span
+                >
+                <h3>Reading a flamegraph without getting lost</h3>
+                <p>
+                  The five shapes worth recognizing, and the one that almost
+                  always points at your real bottleneck.
+                </p>
+                <span class="post__more">Read →</span>
+              </div>
+            </a>
+
+            <a class="post" href="#">
+              <div class="post__media post__media--b" aria-hidden="true"></div>
+              <div class="post__body">
+                <span class="post-meta"
+                  ><span class="post-tag">CI</span> · May 30</span
+                >
+                <h3>One line of CI to stop regressions cold</h3>
+                <p>
+                  Adding a strict measurement gate to GitHub Actions, GitLab,
+                  and CircleCI — with copy-paste snippets.
+                </p>
+                <span class="post__more">Read →</span>
+              </div>
+            </a>
+
+            <a class="post" href="#">
+              <div class="post__media post__media--c" aria-hidden="true"></div>
+              <div class="post__body">
+                <span class="post-meta"
+                  ><span class="post-tag">Calibration</span> · May 21</span
+                >
+                <h3>Why your thresholds are six months out of date</h3>
+                <p>
+                  Static budgets rot. Continuous baselines keep your numbers
+                  honest as the app grows around them.
+                </p>
+                <span class="post__more">Read →</span>
+              </div>
+            </a>
+
+            <a class="post" href="#">
+              <div class="post__media post__media--d" aria-hidden="true"></div>
+              <div class="post__body">
+                <span class="post-meta"
+                  ><span class="post-tag">Bundles</span> · May 12</span
+                >
+                <h3>Cutting 40kb without breaking a feature</h3>
+                <p>
+                  A practical pass through tree-shaking, dynamic imports, and
+                  the dependencies you forgot you shipped.
+                </p>
+                <span class="post__more">Read →</span>
+              </div>
+            </a>
+
+            <a class="post" href="#">
+              <div class="post__media post__media--e" aria-hidden="true"></div>
+              <div class="post__body">
+                <span class="post-meta"
+                  ><span class="post-tag">Alerts</span> · May 3</span
+                >
+                <h3>Alerts that arrive with an owner attached</h3>
+                <p>
+                  The difference between "production is slow" and "this commit,
+                  by this person, crossed this threshold."
+                </p>
+                <span class="post__more">Read →</span>
+              </div>
+            </a>
+
+            <a class="post" href="#">
+              <div class="post__media post__media--f" aria-hidden="true"></div>
+              <div class="post__body">
+                <span class="post-meta"
+                  ><span class="post-tag">Engineering</span> · April 24</span
+                >
+                <h3>Turning "it feels slow" into a number</h3>
+                <p>
+                  How to move a team from vibes to budgets — and make the budget
+                  the thing everyone trusts.
+                </p>
+                <span class="post__more">Read →</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CTA ===== -->
+      <section class="cta" id="cta">
+        <div class="container cta__inner">
+          <div class="cta__glow" aria-hidden="true"></div>
+          <h2>Measure what <span class="grad">matters</span></h2>
+          <p>
+            Get the next post in your inbox, plus the occasional deep dive on
+            keeping codebases within spec.
+          </p>
+          <form class="cta__form" onsubmit="return false;">
+            <input
+              type="email"
+              placeholder="you@company.com"
+              aria-label="Work email"
+              required
+            />
+            <button type="submit" class="btn btn--primary btn--lg">
+              Subscribe
+            </button>
+          </form>
+          <p class="cta__fine">No spam · Unsubscribe anytime</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer" id="docs">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <img
+            src="../ccBranding/exports/svg/logo-horizontal-for-light-bg.svg"
+            alt="Code Caliper"
+            class="footer__logo"
+          />
+          <p>Precision tooling for modern codebases.</p>
+        </div>
+        <nav class="footer__col">
+          <h4>Product</h4>
+          <a href="index.html#features">Features</a>
+          <a href="index.html#workflow">How it works</a>
+          <a href="index.html#pricing">Pricing</a>
+          <a href="#">Changelog</a>
+        </nav>
+        <nav class="footer__col">
+          <h4>Developers</h4>
+          <a href="#">Documentation</a>
+          <a href="#">CLI reference</a>
+          <a href="#">API</a>
+          <a href="#">Status</a>
+        </nav>
+        <nav class="footer__col">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="blog.html">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+      <div class="container footer__bottom">
+        <span>© 2026 Code Caliper, Inc. All rights reserved.</span>
+        <div class="footer__legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Security</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Self-contained interactions for the frozen reference pages -->
+    <script>
+      (function () {
+        var t = document.getElementById("navToggle");
+        var m = document.getElementById("navMobile");
+        if (t && m) {
+          t.addEventListener("click", function () {
+            var o = m.classList.toggle("open");
+            t.setAttribute("aria-expanded", o ? "true" : "false");
+          });
+          m.querySelectorAll("a").forEach(function (l) {
+            l.addEventListener("click", function () {
+              m.classList.remove("open");
+              t.setAttribute("aria-expanded", "false");
+            });
+          });
+        }
+        if ("IntersectionObserver" in window) {
+          var io = new IntersectionObserver(
+            function (es) {
+              es.forEach(function (e) {
+                if (e.isIntersecting) {
+                  e.target.classList.add("in-view");
+                  io.unobserve(e.target);
+                }
+              });
+            },
+            { threshold: 0.12 }
+          );
+          document
+            .querySelectorAll(".post, .post-featured")
+            .forEach(function (el) {
+              el.classList.add("reveal");
+              io.observe(el);
+            });
+        }
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Caliper — Precision tooling for modern codebases (reference)</title>
+    <meta
+      name="description"
+      content="Code Caliper measures, calibrates, and ships your code with engineering precision. Catch regressions, profile performance, and keep every release within spec."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="../ccBranding/exports/svg/favicon.svg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <!-- ===== Navigation ===== -->
+    <header class="nav" id="top">
+      <div class="container nav__inner">
+        <a href="#top" class="nav__brand" aria-label="Code Caliper home">
+          <img
+            src="../ccBranding/exports/svg/logo-horizontal-for-light-bg.svg"
+            alt="Code Caliper"
+            class="nav__logo"
+          />
+        </a>
+        <nav class="nav__links" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#workflow">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#docs">Docs</a>
+          <a href="blog.html">Blog</a>
+        </nav>
+        <div class="nav__actions">
+          <a href="#" class="btn btn--ghost">Sign in</a>
+          <a href="#cta" class="btn btn--primary">Start free</a>
+        </div>
+        <button
+          class="nav__toggle"
+          id="navToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="nav__mobile" id="navMobile" aria-label="Mobile">
+        <a href="#features">Features</a>
+        <a href="#workflow">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#docs">Docs</a>
+        <a href="blog.html">Blog</a>
+        <a href="#cta" class="btn btn--primary btn--block">Start free</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===== Hero ===== -->
+      <section class="hero">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <span class="eyebrow">Developer tooling, calibrated</span>
+            <h1>Measure twice.<br /><span class="grad">Ship once.</span></h1>
+            <p class="hero__sub">
+              Code Caliper instruments your codebase with engineering-grade
+              precision — profiling performance, catching regressions, and
+              keeping every release within spec, automatically.
+            </p>
+            <div class="hero__cta">
+              <a href="#cta" class="btn btn--primary btn--lg"
+                >Start measuring free</a
+              >
+              <a href="#workflow" class="btn btn--ghost btn--lg"
+                >See how it works →</a
+              >
+            </div>
+            <div class="hero__meta">
+              <span><strong>2&nbsp;min</strong> to first measurement</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span>No credit card required</span>
+            </div>
+          </div>
+
+          <!-- Code window mockup -->
+          <div class="window" aria-hidden="true">
+            <div class="window__bar">
+              <span class="window__dot"></span>
+              <span class="window__dot"></span>
+              <span class="window__dot"></span>
+              <span class="window__title">caliper · report.tsx</span>
+            </div>
+            <pre
+              class="window__code"
+            ><code><span class="c-com">// run: caliper measure --strict</span>
+<span class="c-key">const</span> <span class="c-var">report</span> = <span class="c-fn">await</span> caliper.<span class="c-fn">profile</span>({
+  budget: { <span class="c-var">lcp</span>: <span class="c-num">2500</span>, <span class="c-var">bundle</span>: <span class="c-str">"180kb"</span> },
+  baseline: <span class="c-str">"main"</span>,
+});
+
+<span class="c-com">// ✓ within spec — diff vs baseline</span>
+<span class="c-var">report</span>.<span class="c-fn">assert</span>(<span class="c-var">r</span> => r.delta &lt; <span class="c-num">0.5</span>);</code></pre>
+            <div class="window__gauge">
+              <div class="gauge">
+                <span class="gauge__label">Bundle</span>
+                <span class="gauge__bar"><i style="--w: 72%"></i></span>
+                <span class="gauge__val">172<small>kb</small></span>
+              </div>
+              <div class="gauge">
+                <span class="gauge__label">LCP</span>
+                <span class="gauge__bar"><i style="--w: 54%"></i></span>
+                <span class="gauge__val">1.9<small>s</small></span>
+              </div>
+              <div class="gauge gauge--ok">
+                <span class="gauge__label">Status</span>
+                <span class="gauge__pass">within spec ✓</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Trust bar ===== -->
+      <section class="trust">
+        <div class="container">
+          <p class="trust__label">
+            Trusted by engineering teams shipping at scale
+          </p>
+          <div class="trust__logos">
+            <span>Northwind</span>
+            <span>Hyperloop</span>
+            <span>Quanta</span>
+            <span>Meridian</span>
+            <span>Foundry&nbsp;9</span>
+            <span>Beacon</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Features ===== -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section__head">
+            <span class="eyebrow">Capabilities</span>
+            <h2>
+              Everything you need to keep code
+              <span class="grad">within tolerance</span>
+            </h2>
+            <p>
+              A single toolkit for measurement, instrumentation, and enforcement
+              — wired straight into the workflow your team already uses.
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="card">
+              <div class="card__icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 3v18h18" />
+                  <path d="m7 14 3-4 4 3 5-7" />
+                </svg>
+              </div>
+              <h3>Performance profiling</h3>
+              <p>
+                Trace cold starts, render budgets, and query times down to the
+                line — with flamegraphs that point at the real bottleneck.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card__icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 2 4 5v6c0 5 3.5 8 8 11 4.5-3 8-6 8-11V5l-8-3Z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <h3>Regression guards</h3>
+              <p>
+                Set budgets once. Caliper blocks any PR that drifts out of spec
+                and shows the exact diff against your baseline.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card__icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 17V9m5 8V5m5 12v-6m5 6V8" />
+                </svg>
+              </div>
+              <h3>Live calibration</h3>
+              <p>
+                Continuous baselines that adapt as your app grows, so thresholds
+                reflect reality instead of a number from six months ago.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card__icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16" />
+                </svg>
+              </div>
+              <h3>CI-native</h3>
+              <p>
+                One line in your pipeline. Works with GitHub Actions, GitLab,
+                CircleCI, and anything that speaks a shell.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card__icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+              </div>
+              <h3>Real-time alerts</h3>
+              <p>
+                Get pinged in Slack the moment production drifts past a
+                threshold — with the commit and owner already attached.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card__icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <path d="M3 9h18M9 21V9" />
+                </svg>
+              </div>
+              <h3>Unified dashboards</h3>
+              <p>
+                Every metric, every service, one source of truth — shareable
+                with the whole team, no SQL required.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Workflow ===== -->
+      <section class="section section--alt" id="workflow">
+        <div class="container">
+          <div class="section__head">
+            <span class="eyebrow">How it works</span>
+            <h2>
+              From install to insight in <span class="grad">three steps</span>
+            </h2>
+          </div>
+
+          <div class="steps">
+            <div class="step">
+              <span class="step__num">01</span>
+              <h3>Install the CLI</h3>
+              <p>
+                Drop Caliper into any repo with a single command. Zero config to
+                get your first measurement.
+              </p>
+              <pre
+                class="step__code"
+              ><code><span class="c-com">$</span> npm i -D <span class="c-str">@codecaliper/cli</span></code></pre>
+            </div>
+            <div class="step">
+              <span class="step__num">02</span>
+              <h3>Define your spec</h3>
+              <p>
+                Declare the budgets that matter — bundle size, latency, coverage
+                — in a tiny config file.
+              </p>
+              <pre class="step__code"><code><span class="c-key">budgets</span>:
+  bundle: <span class="c-str">"180kb"</span>
+  lcp: <span class="c-num">2500</span></code></pre>
+            </div>
+            <div class="step">
+              <span class="step__num">03</span>
+              <h3>Ship with confidence</h3>
+              <p>
+                Caliper measures every commit, flags drift before merge, and
+                keeps your baseline honest.
+              </p>
+              <pre
+                class="step__code"
+              ><code><span class="c-com">$</span> caliper measure <span class="c-key">--strict</span>
+<span class="c-ok">✓ within spec</span></code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Stats ===== -->
+      <section class="stats">
+        <div class="container stats__grid">
+          <div class="stat">
+            <span class="stat__num grad">40%</span>
+            <span class="stat__label">faster regression detection</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num grad">2M+</span>
+            <span class="stat__label">measurements run daily</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num grad">99.99%</span>
+            <span class="stat__label">pipeline uptime</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num grad">12k</span>
+            <span class="stat__label">teams calibrating with us</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Testimonial ===== -->
+      <section class="section">
+        <div class="container">
+          <figure class="quote">
+            <blockquote>
+              “We cut a class of performance regressions entirely. Caliper
+              turned ‘it feels slow’ into a number we could put a budget on —
+              and then enforce.”
+            </blockquote>
+            <figcaption>
+              <span class="quote__avatar" aria-hidden="true">DR</span>
+              <span>
+                <strong>Dana Reyes</strong>
+                <small>Principal Engineer, Meridian</small>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== Pricing ===== -->
+      <section class="section section--alt" id="pricing">
+        <div class="container">
+          <div class="section__head">
+            <span class="eyebrow">Pricing</span>
+            <h2>
+              Simple plans that scale <span class="grad">with your team</span>
+            </h2>
+            <p>Start free, upgrade when you outgrow it. No surprises.</p>
+          </div>
+
+          <div class="grid grid--3 pricing">
+            <article class="plan">
+              <h3 class="plan__name">Solo</h3>
+              <p class="plan__price"><span>$0</span>/mo</p>
+              <p class="plan__desc">For individuals and side projects.</p>
+              <ul class="plan__list">
+                <li>1 repository</li>
+                <li>Core profiling</li>
+                <li>7-day history</li>
+                <li>Community support</li>
+              </ul>
+              <a href="#cta" class="btn btn--ghost btn--block">Get started</a>
+            </article>
+
+            <article class="plan plan--featured">
+              <span class="plan__badge">Most popular</span>
+              <h3 class="plan__name">Team</h3>
+              <p class="plan__price"><span>$29</span>/mo</p>
+              <p class="plan__desc">For teams shipping together.</p>
+              <ul class="plan__list">
+                <li>Unlimited repositories</li>
+                <li>Regression guards in CI</li>
+                <li>90-day history</li>
+                <li>Slack &amp; email alerts</li>
+                <li>Priority support</li>
+              </ul>
+              <a href="#cta" class="btn btn--primary btn--block"
+                >Start free trial</a
+              >
+            </article>
+
+            <article class="plan">
+              <h3 class="plan__name">Enterprise</h3>
+              <p class="plan__price"><span>Custom</span></p>
+              <p class="plan__desc">For org-wide rollouts.</p>
+              <ul class="plan__list">
+                <li>SSO &amp; SAML</li>
+                <li>Self-hosted option</li>
+                <li>Unlimited history</li>
+                <li>Dedicated SLA</li>
+                <li>Solutions engineer</li>
+              </ul>
+              <a href="#cta" class="btn btn--ghost btn--block">Contact sales</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CTA ===== -->
+      <section class="cta" id="cta">
+        <div class="container cta__inner">
+          <div class="cta__glow" aria-hidden="true"></div>
+          <h2>Bring your codebase <span class="grad">within spec</span></h2>
+          <p>
+            Join thousands of engineers measuring what matters. Your first
+            measurement is two minutes away.
+          </p>
+          <form class="cta__form" onsubmit="return false;">
+            <input
+              type="email"
+              placeholder="you@company.com"
+              aria-label="Work email"
+              required
+            />
+            <button type="submit" class="btn btn--primary btn--lg">
+              Start free
+            </button>
+          </form>
+          <p class="cta__fine">
+            Free forever for solo developers · No credit card required
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer" id="docs">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <img
+            src="../ccBranding/exports/svg/logo-horizontal-for-light-bg.svg"
+            alt="Code Caliper"
+            class="footer__logo"
+          />
+          <p>Precision tooling for modern codebases.</p>
+        </div>
+        <nav class="footer__col">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#workflow">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#">Changelog</a>
+        </nav>
+        <nav class="footer__col">
+          <h4>Developers</h4>
+          <a href="#">Documentation</a>
+          <a href="#">CLI reference</a>
+          <a href="#">API</a>
+          <a href="#">Status</a>
+        </nav>
+        <nav class="footer__col">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="blog.html">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+      <div class="container footer__bottom">
+        <span>© 2026 Code Caliper, Inc. All rights reserved.</span>
+        <div class="footer__legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Security</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Self-contained interactions for the frozen reference pages -->
+    <script>
+      (function () {
+        var t = document.getElementById("navToggle");
+        var m = document.getElementById("navMobile");
+        if (t && m) {
+          t.addEventListener("click", function () {
+            var o = m.classList.toggle("open");
+            t.setAttribute("aria-expanded", o ? "true" : "false");
+          });
+          m.querySelectorAll("a").forEach(function (l) {
+            l.addEventListener("click", function () {
+              m.classList.remove("open");
+              t.setAttribute("aria-expanded", "false");
+            });
+          });
+        }
+        if ("IntersectionObserver" in window) {
+          var io = new IntersectionObserver(
+            function (es) {
+              es.forEach(function (e) {
+                if (e.isIntersecting) {
+                  e.target.classList.add("in-view");
+                  io.unobserve(e.target);
+                }
+              });
+            },
+            { threshold: 0.12 }
+          );
+          document
+            .querySelectorAll(".card, .step, .plan, .stat, .quote")
+            .forEach(function (el) {
+              el.classList.add("reveal");
+              io.observe(el);
+            });
+        }
+      })();
+    </script>
+  </body>
+</html>

@@ -19,7 +19,7 @@
       { threshold: 0.12 }
     );
     document
-      .querySelectorAll(".card, .step, .plan, .stat, .quote")
+      .querySelectorAll(".card, .step, .plan, .stat, .quote, .member")
       .forEach(function (el) {
         el.classList.add("reveal");
         io.observe(el);

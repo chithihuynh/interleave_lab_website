@@ -5,10 +5,9 @@
 (function () {
   "use strict";
 
-  // On the homepage we can use in-page anchors (#features); on other pages we
-  // need to point back at index.html. Detect by a section that only exists on
-  // the homepage.
-  var onHome = !!document.getElementById("features");
+  // On the homepage we can use in-page anchors (#idea); on other pages we need
+  // to point back at index.html. The homepage marks itself with <body data-home>.
+  var onHome = document.body.hasAttribute("data-home");
   var p = onHome ? "" : "index.html"; // prefix for cross-page anchor links
 
   // ---- Header --------------------------------------------------------------
@@ -21,29 +20,22 @@
               <img src="ccBranding/exports/svg/logo-horizontal-for-light-bg.svg" alt="Code Caliper" class="nav__logo" />
             </a>
             <nav class="nav__links" aria-label="Primary">
-              <!--
-              <a href="${p}#features">Features</a>
-              <a href="${p}#workflow">How it works</a>
-              <a href="${p}#pricing">Pricing</a>
-              <a href="${p}#docs">Docs</a>
-              -->
+              <a href="${p}#idea">The idea</a>
+              <a href="${p}#team">Team</a>
               <a href="blog.html">Blog</a>
             </nav>
             <div class="nav__actions">
-              <a href="#" class="btn btn--ghost">Sign in</a>
-              <a href="${p}#cta" class="btn btn--primary">Start free</a>
+              <a href="${p}#cta" class="btn btn--primary">Get early access</a>
             </div>
             <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
               <span></span><span></span><span></span>
             </button>
           </div>
           <nav class="nav__mobile" id="navMobile" aria-label="Mobile">
-            <a href="${p}#features">Features</a>
-            <a href="${p}#workflow">How it works</a>
-            <a href="${p}#pricing">Pricing</a>
-            <a href="${p}#docs">Docs</a>
+            <a href="${p}#idea">The idea</a>
+            <a href="${p}#team">Team</a>
             <a href="blog.html">Blog</a>
-            <a href="${p}#cta" class="btn btn--primary btn--block">Start free</a>
+            <a href="${p}#cta" class="btn btn--primary btn--block">Get early access</a>
           </nav>
         </header>`;
 
@@ -73,41 +65,22 @@
           <div class="container footer__inner">
             <div class="footer__brand">
               <img src="ccBranding/exports/svg/logo-horizontal-for-light-bg.svg" alt="Code Caliper" class="footer__logo" />
-              <p>Precision tooling for modern codebases.</p>
+              <p>An early-stage idea: precision tooling for modern codebases.</p>
             </div>
-            <!--
             <nav class="footer__col">
-              <h4>Product</h4>
-              <a href="${p}#features">Features</a>
-              <a href="${p}#workflow">How it works</a>
-              <a href="${p}#pricing">Pricing</a>
-              <a href="#">Changelog</a>
-            </nav>
-            -->
-            <!--
-            <nav class="footer__col">
-              <h4>Developers</h4>
-              <a href="#">Documentation</a>
-              <a href="#">CLI reference</a>
-              <a href="#">API</a>
-              <a href="#">Status</a>
-            </nav>
-            -->
-            <nav class="footer__col">
-              <h4>Company</h4>
-              <a href="#">About</a>
+              <h4>Explore</h4>
+              <a href="${p}#idea">The idea</a>
+              <a href="${p}#team">Team</a>
               <a href="blog.html">Blog</a>
-              <a href="#">Careers</a>
-              <a href="#">Contact</a>
+            </nav>
+            <nav class="footer__col">
+              <h4>Get in touch</h4>
+              <a href="${p}#cta">Early access</a>
+              <a href="mailto:hello@codecaliper.dev">Contact</a>
             </nav>
           </div>
           <div class="container footer__bottom">
-            <span>© 2026 Code Caliper, Inc. All rights reserved.</span>
-            <!-- <div class="footer__legal">
-              <a href="#">Privacy</a>
-              <a href="#">Terms</a>
-              <a href="#">Security</a>
-            </div> -->
+            <span>© 2026 Code Caliper. Building in public.</span>
           </div>
         </footer>`;
     }
