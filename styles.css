@@ -41,6 +41,10 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
+/* Shared layout wrappers render their children as if direct body children,
+   so sticky nav and normal flow behave exactly as before. */
+site-header, site-footer { display: contents; }
+
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 
 body {

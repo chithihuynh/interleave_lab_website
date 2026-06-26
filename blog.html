@@ -28,51 +28,8 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <!-- ===== Navigation ===== -->
-    <header class="nav" id="top">
-      <div class="container nav__inner">
-        <a
-          href="index.html#top"
-          class="nav__brand"
-          aria-label="Code Caliper home"
-        >
-          <img
-            src="ccBranding/exports/svg/logo-horizontal-for-light-bg.svg"
-            alt="Code Caliper"
-            class="nav__logo"
-          />
-        </a>
-        <nav class="nav__links" aria-label="Primary">
-          <a href="index.html#features">Features</a>
-          <a href="index.html#workflow">How it works</a>
-          <a href="index.html#pricing">Pricing</a>
-          <a href="index.html#docs">Docs</a>
-          <a href="blog.html">Blog</a>
-        </nav>
-        <div class="nav__actions">
-          <a href="#" class="btn btn--ghost">Sign in</a>
-          <a href="index.html#cta" class="btn btn--primary">Start free</a>
-        </div>
-        <button
-          class="nav__toggle"
-          id="navToggle"
-          aria-label="Toggle menu"
-          aria-expanded="false"
-        >
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-      <nav class="nav__mobile" id="navMobile" aria-label="Mobile">
-        <a href="index.html#features">Features</a>
-        <a href="index.html#workflow">How it works</a>
-        <a href="index.html#pricing">Pricing</a>
-        <a href="index.html#docs">Docs</a>
-        <a href="blog.html">Blog</a>
-        <a href="index.html#cta" class="btn btn--primary btn--block"
-          >Start free</a
-        >
-      </nav>
-    </header>
+    <!-- ===== Navigation (shared — see layout.js) ===== -->
+    <site-header></site-header>
 
     <main>
       <!-- ===== Page hero ===== -->
@@ -229,49 +186,10 @@
       </section>
     </main>
 
-    <!-- ===== Footer ===== -->
-    <footer class="footer" id="docs">
-      <div class="container footer__inner">
-        <div class="footer__brand">
-          <img
-            src="ccBranding/exports/svg/logo-horizontal-for-light-bg.svg"
-            alt="Code Caliper"
-            class="footer__logo"
-          />
-          <p>Precision tooling for modern codebases.</p>
-        </div>
-        <nav class="footer__col">
-          <h4>Product</h4>
-          <a href="index.html#features">Features</a>
-          <a href="index.html#workflow">How it works</a>
-          <a href="index.html#pricing">Pricing</a>
-          <a href="#">Changelog</a>
-        </nav>
-        <nav class="footer__col">
-          <h4>Developers</h4>
-          <a href="#">Documentation</a>
-          <a href="#">CLI reference</a>
-          <a href="#">API</a>
-          <a href="#">Status</a>
-        </nav>
-        <nav class="footer__col">
-          <h4>Company</h4>
-          <a href="#">About</a>
-          <a href="blog.html">Blog</a>
-          <a href="#">Careers</a>
-          <a href="#">Contact</a>
-        </nav>
-      </div>
-      <div class="container footer__bottom">
-        <span>© 2026 Code Caliper, Inc. All rights reserved.</span>
-        <div class="footer__legal">
-          <a href="#">Privacy</a>
-          <a href="#">Terms</a>
-          <a href="#">Security</a>
-        </div>
-      </div>
-    </footer>
+    <!-- ===== Footer (shared — see layout.js) ===== -->
+    <site-footer></site-footer>
 
+    <script src="layout.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

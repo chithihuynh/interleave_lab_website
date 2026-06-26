@@ -2,24 +2,8 @@
 (function () {
   "use strict";
 
-  // Mobile nav toggle
-  var toggle = document.getElementById("navToggle");
-  var mobile = document.getElementById("navMobile");
-
-  if (toggle && mobile) {
-    toggle.addEventListener("click", function () {
-      var open = mobile.classList.toggle("open");
-      toggle.setAttribute("aria-expanded", open ? "true" : "false");
-    });
-
-    // Close menu after tapping a link
-    mobile.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", function () {
-        mobile.classList.remove("open");
-        toggle.setAttribute("aria-expanded", "false");
-      });
-    });
-  }
+  // Note: the mobile nav toggle is wired up inside the shared <site-header>
+  // component (layout.js), so it lives with the markup it controls.
 
   // Reveal sections on scroll
   if ("IntersectionObserver" in window) {
