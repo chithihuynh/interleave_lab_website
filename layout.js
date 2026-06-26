@@ -64,7 +64,7 @@
         <footer class="footer" id="docs">
           <div class="container footer__inner">
             <div class="footer__brand">
-              <img src="ccBranding/exports/svg/logo-horizontal-for-light-bg.svg" alt="Code Caliper" class="footer__logo" />
+              <img src="ccBranding/exports/svg/logo-stacked-for-light-bg.svg" alt="Code Caliper" class="footer__logo" />
               <p>An early-stage idea: precision tooling for modern codebases.</p>
             </div>
             <nav class="footer__col">
