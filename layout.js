@@ -84,7 +84,7 @@
             </nav>
           </div>
           <div class="container footer__bottom">
-            <span>© 2026 Code Caliper. Building in public.</span>
+            <span>&copy 2026 Code Caliper</span>
           </div>
         </footer>`;
     }

@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Code Caliper — Precision tooling for modern codebases</title>
+    <title>Code Caliper &vert; Catch the ordering bugs your tests miss</title>
     <meta
       name="description"
-      content="Code Caliper is an early-stage idea: precision tooling to measure, calibrate, and keep your code within spec. We're a small team looking for the first people to build it with."
+      content="Code Caliper is an early idea: tooling that explores the event orderings your tests never hit, to catch the heisenbugs that crash distributed systems in production. Research-backed, and looking for the first teams to build it with."
     />
     <link
       rel="icon"
@@ -15,11 +15,11 @@
     />
     <meta
       property="og:title"
-      content="Code Caliper — Precision tooling for modern codebases"
+      content="Code Caliper &vert; Catch the ordering bugs your tests miss"
     />
     <meta
       property="og:description"
-      content="An early-stage idea: precision tooling to measure, calibrate, and keep your code within spec."
+      content="An early idea: explore the event orderings your tests never hit, and catch the heisenbugs that only crash in production."
     />
     <meta property="og:image" content="ccBranding/exports/svg/og-share.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -40,12 +40,17 @@
         <div class="hero__glow" aria-hidden="true"></div>
         <div class="container">
           <span class="eyebrow">Early access · Research-backed</span>
-          <h1>Measure twice.<br /><span class="grad">Ship once.</span></h1>
+          <h1>
+            Test one run.<br /><span class="grad">Find every ordering.</span>
+          </h1>
           <p>
-            Code Caliper is an idea we're building: precision tooling to
-            measure, calibrate, and keep your code within spec. We're early — a
-            small team with a clear problem in mind — and looking for the first
-            people to shape it with us.
+            Your test suite checks the one path it happened to take. But in
+            distributed systems the same code can run in countless event
+            orderings — and that's where the bugs hide: heisenbugs that crash
+            once in production and never reproduce. Code Caliper is an early
+            idea for surfacing those orderings from a single run. It's built on
+            published research, and we're looking for the first teams to shape
+            it with us.
           </p>
           <div class="hero__cta hero__cta--center">
             <a
@@ -87,14 +92,20 @@
                   stroke-linecap="round"
                   stroke-linejoin="round"
                 >
-                  <path d="M3 3v18h18" />
-                  <path d="m7 14 3-4 4 3 5-7" />
+                  <path
+                    d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"
+                  />
+                  <path d="m18 2 4 4-4 4" />
+                  <path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2" />
+                  <path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8" />
+                  <path d="m18 14 4 4-4 4" />
                 </svg>
               </div>
-              <h3>Performance as a budget</h3>
+              <h3>Explore the orderings tests miss</h3>
               <p>
-                Treat speed like a number you can set, track, and defend — not a
-                vague feeling that something "got slower."
+                Your suite checks the path it happened to take. We want to walk
+                the event orderings it never tried — where the protocol
+                violations actually hide.
               </p>
             </article>
 
@@ -108,14 +119,15 @@
                   stroke-linecap="round"
                   stroke-linejoin="round"
                 >
-                  <path d="M12 2 4 5v6c0 5 3.5 8 8 11 4.5-3 8-6 8-11V5l-8-3Z" />
-                  <path d="m9 12 2 2 4-4" />
+                  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                  <path d="M3 3v5h5" />
                 </svg>
               </div>
-              <h3>Catch drift before merge</h3>
+              <h3>Replay one run, many interleavings</h3>
               <p>
-                The goal: surface regressions at the pull request, where they're
-                cheap to fix — not after they've reached production.
+                The goal: take a single recorded run and reason about the
+                rearrangements of its events that could crash — turning a
+                heisenbug into something you can actually reproduce.
               </p>
             </article>
 
@@ -129,13 +141,17 @@
                   stroke-linecap="round"
                   stroke-linejoin="round"
                 >
-                  <path d="M4 17V9m5 8V5m5 12v-6m5 6V8" />
+                  <rect x="9" y="2" width="6" height="6" rx="1" />
+                  <rect x="3" y="16" width="6" height="6" rx="1" />
+                  <rect x="15" y="16" width="6" height="6" rx="1" />
+                  <path d="M12 8v4M6 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2" />
                 </svg>
               </div>
-              <h3>Calibration that keeps up</h3>
+              <h3>Built for distributed systems</h3>
               <p>
-                Baselines that move with your app, so the thresholds you trust
-                never quietly go stale on you.
+                Callbacks, messages, async events — wherever order isn't
+                guaranteed, the same class of bug shows up. That concurrency is
+                exactly where we're aiming.
               </p>
             </article>
           </div>
@@ -207,9 +223,7 @@
               Request early access
             </a>
           </div>
-          <p class="cta__fine">
-            Early users get a direct line to the team
-          </p>
+          <p class="cta__fine">Early users get a direct line to the team</p>
         </div>
       </section>
     </main>
