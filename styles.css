@@ -395,19 +395,7 @@ a { color: inherit; text-decoration: none; }
 }
 .cta h2 { position: relative; font-size: clamp(2rem, 4vw, 2.9rem); font-weight: 800; letter-spacing: -0.02em; }
 .cta p { position: relative; max-width: 36em; margin: 16px auto 0; color: var(--muted); font-size: 1.08rem; }
-.cta__form { position: relative; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 32px auto 0; max-width: 480px; }
-.cta__form input {
-  flex: 1 1 240px;
-  padding: 14px 18px;
-  border-radius: 999px;
-  border: 1px solid var(--line-strong);
-  background: #ffffff;
-  color: var(--ink);
-  font-size: 1rem;
-  font-family: inherit;
-}
-.cta__form input::placeholder { color: var(--muted-2); }
-.cta__form input:focus { outline: none; border-color: var(--teal-light); box-shadow: 0 0 0 3px rgba(65, 159, 202, 0.18); }
+.cta__actions { position: relative; display: flex; justify-content: center; margin: 32px auto 0; }
 .cta__fine { position: relative; margin-top: 20px; font-size: 0.86rem; color: var(--muted-2); }
 
 /* Footer */
