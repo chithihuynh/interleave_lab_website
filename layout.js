@@ -10,6 +10,10 @@
   var onHome = document.body.hasAttribute("data-home");
   var p = onHome ? "" : "index.html"; // prefix for cross-page anchor links
 
+  // Early-access signup — Google Form. Update this URL in one place.
+  var formUrl =
+    "https://docs.google.com/forms/d/e/1FAIpQLScISpPWbZ0gmd2XmfxFgFyC6F3LislWAjSDbfSzM6in8OXQ1g/viewform?usp=dialog";
+
   // ---- Header --------------------------------------------------------------
   class SiteHeader extends HTMLElement {
     connectedCallback() {
@@ -25,7 +29,7 @@
               <a href="blog.html">Blog</a>
             </nav>
             <div class="nav__actions">
-              <a href="${p}#cta" class="btn btn--primary">Get early access</a>
+              <a href="${formUrl}" class="btn btn--primary" target="_blank" rel="noopener">Get early access</a>
             </div>
             <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
               <span></span><span></span><span></span>
@@ -35,7 +39,7 @@
             <a href="${p}#idea">The idea</a>
             <a href="${p}#team">Team</a>
             <a href="blog.html">Blog</a>
-            <a href="${p}#cta" class="btn btn--primary btn--block">Get early access</a>
+            <a href="${formUrl}" class="btn btn--primary btn--block" target="_blank" rel="noopener">Get early access</a>
           </nav>
         </header>`;
 
@@ -75,7 +79,7 @@
             </nav>
             <nav class="footer__col">
               <h4>Get in touch</h4>
-              <a href="${p}#cta">Early access</a>
+              <a href="${formUrl}" target="_blank" rel="noopener">Early access</a>
               <a href="mailto:hello@codecaliper.dev">Contact</a>
             </nav>
           </div>
