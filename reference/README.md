@@ -12,7 +12,7 @@ site** — edit the files in the project root for the real site.
 - `reference/blog.html` — full blog with sample posts
 
 These pages are self-contained: they reuse the shared `../styles.css` and brand
-assets in `../ccBranding/`, but carry their own header/footer/script inline so
+assets in `../assets/images/ccBranding/`, but carry their own header/footer/script inline so
 they keep working even as the live site changes.
 
 Open `reference/index.html` in a browser to view it.

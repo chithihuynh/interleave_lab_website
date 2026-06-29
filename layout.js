@@ -21,7 +21,7 @@
         <header class="nav" id="top">
           <div class="container nav__inner">
             <a href="${p}#top" class="nav__brand" aria-label="Code Caliper home">
-              <img src="ccBranding/svg/logo-horizontal-for-light-bg.svg" alt="Code Caliper" class="nav__logo" />
+              <img src="assets/images/ccBranding/svg/logo-horizontal-for-light-bg.svg" alt="Code Caliper" class="nav__logo" />
             </a>
             <nav class="nav__links" aria-label="Primary">
               <a href="${p}#idea">The idea</a>
@@ -68,7 +68,7 @@
         <footer class="footer" id="docs">
           <div class="container footer__inner">
             <div class="footer__brand">
-              <img src="ccBranding/svg/wordmark-for-light-bg.svg" alt="Code Caliper" class="footer__logo" />
+              <img src="assets/images/ccBranding/svg/wordmark-for-light-bg.svg" alt="Code Caliper" class="footer__logo" />
               <p>An early-stage idea: precise reasoning about the orderings your tests miss.</p>
             </div>
             <nav class="footer__col">
