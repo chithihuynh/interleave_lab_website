@@ -4,7 +4,7 @@ This folder is a **frozen snapshot** of the original, fully-built version of the
 site (hero with sample code, trusted-by logos, feature grid, workflow steps,
 stats, testimonial, pricing, and a blog with sample posts).
 
-It's kept here as a reference / inspiration to grow into once Code Caliper has
+It's kept here as a reference / inspiration to grow into once Lenticular Lab has
 real customers, capabilities, and content. **Nothing here is wired into the live
 site** — edit the files in the project root for the real site.
 

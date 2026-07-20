@@ -1,5 +1,5 @@
 /* ============================================================
-   Code Caliper — brand-aligned stylesheet
+   Lenticular Lab — brand-aligned stylesheet
    Palette pulled directly from assets/images/brand/ exports:
      #2a6377  deep teal (primary)      #419fca  accent cyan-blue
      #7ec9da  light teal               #8fc1ec  light blue
@@ -401,8 +401,9 @@ a { color: inherit; text-decoration: none; }
 /* Footer */
 .footer { position: relative; z-index: 1; border-top: 1px solid var(--line); padding: 64px 0 30px; background: var(--bg-2); }
 .footer__inner { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 36px; }
-.footer__logo { height: 32px; margin-bottom: 16px; }
-.footer__brand p { color: var(--muted); font-size: 0.95rem; max-width: 24em; }
+.footer__brand { text-align: center; }
+.footer__logo { height: 120px; margin: 0 auto 16px; }
+.footer__brand p { color: var(--muted); font-size: 0.95rem; max-width: 24em; margin-left: auto; margin-right: auto; }
 .footer__col h4 { font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-2); margin-bottom: 16px; }
 .footer__col a { display: block; color: var(--muted); font-size: 0.95rem; padding: 5px 0; transition: color .15s var(--ease); }
 .footer__col a:hover { color: var(--ink); }
