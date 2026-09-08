@@ -1,4 +1,4 @@
-// Lenticular Lab — minimal interactions
+// Lenticular Lab: minimal interactions
 (function () {
   "use strict";
 

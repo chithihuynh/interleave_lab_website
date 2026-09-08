@@ -1,5 +1,5 @@
 /* ============================================================
-   Lenticular Lab — brand-aligned stylesheet
+   Lenticular Lab: brand-aligned stylesheet
    Palette pulled directly from assets/images/brand/ exports:
      #2a6377  deep teal (primary)      #419fca  accent cyan-blue
      #7ec9da  light teal               #8fc1ec  light blue
@@ -8,7 +8,7 @@
    ============================================================ */
 
 :root {
-  --teal:        #2a6377;   /* deep teal — primary */
+  --teal:        #2a6377;   /* deep teal, primary */
   --teal-light:  #2f86ad;   /* readable mid teal on white */
   --accent:      #2f86ad;
   --accent-2:    #419fca;

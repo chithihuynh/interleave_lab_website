@@ -1,4 +1,4 @@
-// Lenticular Lab — shared layout (header + footer)
+// Lenticular Lab: shared layout (header + footer)
 // Single source of truth for the nav and footer used on every page.
 // Edit the markup here once; index.html, blog.html, and any future page
 // pick the change up automatically via the <site-header> / <site-footer> tags.
@@ -10,7 +10,7 @@
   var onHome = document.body.hasAttribute("data-home");
   var p = onHome ? "" : "index.html"; // prefix for cross-page anchor links
 
-  // Early-access signup — Google Form. Update this URL in one place.
+  // Early-access signup, Google Form. Update this URL in one place.
   var formUrl =
     "https://docs.google.com/forms/d/e/1FAIpQLScISpPWbZ0gmd2XmfxFgFyC6F3LislWAjSDbfSzM6in8OXQ1g/viewform?usp=dialog";
 

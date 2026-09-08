@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>
-      Lenticular Lab — Precision tooling for modern codebases (reference)
+      Lenticular Lab &vert; Precision tooling for modern codebases (reference)
     </title>
     <meta
       name="description"
@@ -74,7 +74,7 @@
             <h1>Measure twice.<br /><span class="grad">Ship once.</span></h1>
             <p class="hero__sub">
               Lenticular Lab instruments your codebase with engineering-grade
-              precision — profiling performance, catching regressions, and
+              precision: profiling performance, catching regressions, and
               keeping every release within spec, automatically.
             </p>
             <div class="hero__cta">
@@ -98,17 +98,17 @@
               <span class="window__dot"></span>
               <span class="window__dot"></span>
               <span class="window__dot"></span>
-              <span class="window__title">caliper · report.tsx</span>
+              <span class="window__title">lenticular · report.tsx</span>
             </div>
             <pre
               class="window__code"
-            ><code><span class="c-com">// run: caliper measure --strict</span>
-<span class="c-key">const</span> <span class="c-var">report</span> = <span class="c-fn">await</span> caliper.<span class="c-fn">profile</span>({
+            ><code><span class="c-com">// run: lenticular measure --strict</span>
+<span class="c-key">const</span> <span class="c-var">report</span> = <span class="c-fn">await</span> lenticular.<span class="c-fn">profile</span>({
   budget: { <span class="c-var">lcp</span>: <span class="c-num">2500</span>, <span class="c-var">bundle</span>: <span class="c-str">"180kb"</span> },
   baseline: <span class="c-str">"main"</span>,
 });
 
-<span class="c-com">// ✓ within spec — diff vs baseline</span>
+<span class="c-com">// ✓ within spec, diff vs baseline</span>
 <span class="c-var">report</span>.<span class="c-fn">assert</span>(<span class="c-var">r</span> => r.delta &lt; <span class="c-num">0.5</span>);</code></pre>
             <div class="window__gauge">
               <div class="gauge">
@@ -157,8 +157,8 @@
               <span class="grad">within tolerance</span>
             </h2>
             <p>
-              A single toolkit for measurement, instrumentation, and enforcement
-              — wired straight into the workflow your team already uses.
+              A single toolkit for measurement, instrumentation, and enforcement,
+              wired straight into the workflow your team already uses.
             </p>
           </div>
 
@@ -180,7 +180,7 @@
               <h3>Performance profiling</h3>
               <p>
                 Trace cold starts, render budgets, and query times down to the
-                line — with flamegraphs that point at the real bottleneck.
+                line, with flamegraphs that point at the real bottleneck.
               </p>
             </article>
 
@@ -200,8 +200,8 @@
               </div>
               <h3>Regression guards</h3>
               <p>
-                Set budgets once. Caliper blocks any PR that drifts out of spec
-                and shows the exact diff against your baseline.
+                Set budgets once. Lenticular blocks any PR that drifts out of
+                spec and shows the exact diff against your baseline.
               </p>
             </article>
 
@@ -262,7 +262,7 @@
               <h3>Real-time alerts</h3>
               <p>
                 Get pinged in Slack the moment production drifts past a
-                threshold — with the commit and owner already attached.
+                threshold, with the commit and owner already attached.
               </p>
             </article>
 
@@ -282,7 +282,7 @@
               </div>
               <h3>Unified dashboards</h3>
               <p>
-                Every metric, every service, one source of truth — shareable
+                Every metric, every service, one source of truth: shareable
                 with the whole team, no SQL required.
               </p>
             </article>
@@ -305,8 +305,8 @@
               <span class="step__num">01</span>
               <h3>Install the CLI</h3>
               <p>
-                Drop Caliper into any repo with a single command. Zero config to
-                get your first measurement.
+                Drop Lenticular into any repo with a single command. Zero config
+                to get your first measurement.
               </p>
               <pre
                 class="step__code"
@@ -316,8 +316,8 @@
               <span class="step__num">02</span>
               <h3>Define your spec</h3>
               <p>
-                Declare the budgets that matter — bundle size, latency, coverage
-                — in a tiny config file.
+                Declare the budgets that matter: bundle size, latency, coverage,
+                in a tiny config file.
               </p>
               <pre class="step__code"><code><span class="c-key">budgets</span>:
   bundle: <span class="c-str">"180kb"</span>
@@ -327,12 +327,12 @@
               <span class="step__num">03</span>
               <h3>Ship with confidence</h3>
               <p>
-                Caliper measures every commit, flags drift before merge, and
+                Lenticular measures every commit, flags drift before merge, and
                 keeps your baseline honest.
               </p>
               <pre
                 class="step__code"
-              ><code><span class="c-com">$</span> caliper measure <span class="c-key">--strict</span>
+              ><code><span class="c-com">$</span> laliper measure <span class="c-key">--strict</span>
 <span class="c-ok">✓ within spec</span></code></pre>
             </div>
           </div>
@@ -358,26 +358,6 @@
             <span class="stat__num grad">12k</span>
             <span class="stat__label">teams calibrating with us</span>
           </div>
-        </div>
-      </section>
-
-      <!-- ===== Testimonial ===== -->
-      <section class="section">
-        <div class="container">
-          <figure class="quote">
-            <blockquote>
-              “We cut a class of performance regressions entirely. Caliper
-              turned ‘it feels slow’ into a number we could put a budget on —
-              and then enforce.”
-            </blockquote>
-            <figcaption>
-              <span class="quote__avatar" aria-hidden="true">DR</span>
-              <span>
-                <strong>Dana Reyes</strong>
-                <small>Principal Engineer, Meridian</small>
-              </span>
-            </figcaption>
-          </figure>
         </div>
       </section>
 
