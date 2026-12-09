@@ -1,4 +1,4 @@
-// Lenticular Lab: shared layout (header + footer)
+// Interleave Lab: shared layout (header + footer)
 // Single source of truth for the nav and footer used on every page.
 // Edit the markup here once; index.html, blog.html, and any future page
 // pick the change up automatically via the <site-header> / <site-footer> tags.
@@ -20,8 +20,9 @@
       this.innerHTML = `
         <header class="nav" id="top">
           <div class="container nav__inner">
-            <a href="${p}#top" class="nav__brand" aria-label="Lenticular Lab home">
-              <img src="assets/images/brand/svg/lenticular-lab-horizontal-light.svg" alt="Lenticular Lab" class="nav__logo" />
+            <a href="${p}#top" class="nav__brand" aria-label="Interleave Lab home">
+              <img src="assets/images/brand/svg/interleave-lab-icon.svg" alt="" class="nav__logo" />
+              <span class="nav__wordmark">Interleave Lab</span>
             </a>
             <nav class="nav__links" aria-label="Primary">
               <a href="${p}#idea">The idea</a>
@@ -68,7 +69,8 @@
         <footer class="footer" id="docs">
           <div class="container footer__inner">
             <div class="footer__brand">
-              <img src="assets/images/brand/svg/lenticular-lab-stacked-light.svg" alt="Lenticular Lab" class="footer__logo" />
+              <img src="assets/images/brand/svg/interleave-lab-icon.svg" alt="" class="footer__logo" />
+              <span class="footer__wordmark">Interleave Lab</span>
               <p>An early-stage idea: precise reasoning about the orderings your tests miss.</p>
             </div>
             <nav class="footer__col">
@@ -84,7 +86,7 @@
             </nav>
           </div>
           <div class="container footer__bottom">
-            <span>&copy 2026 Lenticular Lab</span>
+            <span>&copy 2027 Interleave Lab</span>
           </div>
         </footer>`;
     }
