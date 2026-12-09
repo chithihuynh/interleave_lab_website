@@ -1,4 +1,4 @@
-// Lenticular Lab: minimal interactions
+// Interleave Lab: minimal interactions
 (function () {
   "use strict";
 
