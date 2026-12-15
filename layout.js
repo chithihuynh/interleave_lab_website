@@ -72,7 +72,8 @@
         <footer class="footer" id="docs">
           <div class="container footer__inner">
             <div class="footer__brand">
-              <img src="assets/images/brand/svg/interleave-lab-wordmark-web-medium.png" alt="Interleave Lab" class="footer__banner" />
+              <img src="assets/images/brand/svg/interleave-lab-icon.svg" alt="" class="footer__logo" />
+              <span class="footer__wordmark">Interleave Lab</span>
               <p>An early-stage idea: precise reasoning about the orderings your tests miss.</p>
             </div>
             <nav class="footer__col">
