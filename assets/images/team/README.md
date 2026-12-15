@@ -7,8 +7,7 @@ Drop team headshots here. Conventions:
   without distortion.
 - **`.jpg` for photos** (or `.webp` if you want smaller files).
 
-Referenced from `index.html` as `assets/images/team/<file>.jpg`, and from pages
-inside `reference/` as `../assets/images/team/<file>.jpg`.
+Referenced from `index.html` as `assets/images/team/<file>.jpg`.
 
 To add or change a member, edit the `#team` section in `index.html`: set the
 `<img>` `src` to the new file and the `alt` to the person's name.

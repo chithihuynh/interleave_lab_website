@@ -14,6 +14,10 @@
   var formUrl =
     "https://docs.google.com/forms/d/e/1FAIpQLScISpPWbZ0gmd2XmfxFgFyC6F3LislWAjSDbfSzM6in8OXQ1g/viewform?usp=dialog";
 
+  // TODO: replace with the Interleave Lab address once that inbox exists.
+  // This is still the old Lenticular Lab email.
+  var contactEmail = "hello@lenticularlab.dev";
+
   // ---- Header --------------------------------------------------------------
   class SiteHeader extends HTMLElement {
     connectedCallback() {
@@ -21,8 +25,7 @@
         <header class="nav" id="top">
           <div class="container nav__inner">
             <a href="${p}#top" class="nav__brand" aria-label="Interleave Lab home">
-              <img src="assets/images/brand/svg/interleave-lab-icon.svg" alt="" class="nav__logo" />
-              <span class="nav__wordmark">Interleave Lab</span>
+              <img src="assets/images/brand/svg/interleave-lab-wordmark-web-medium.svg" alt="" class="nav__banner" />
             </a>
             <nav class="nav__links" aria-label="Primary">
               <a href="${p}#idea">The idea</a>
@@ -69,8 +72,7 @@
         <footer class="footer" id="docs">
           <div class="container footer__inner">
             <div class="footer__brand">
-              <img src="assets/images/brand/svg/interleave-lab-icon.svg" alt="" class="footer__logo" />
-              <span class="footer__wordmark">Interleave Lab</span>
+              <img src="assets/images/brand/svg/interleave-lab-wordmark-web-medium.png" alt="Interleave Lab" class="footer__banner" />
               <p>An early-stage idea: precise reasoning about the orderings your tests miss.</p>
             </div>
             <nav class="footer__col">
@@ -82,7 +84,7 @@
             <nav class="footer__col">
               <h4>Get in touch</h4>
               <a href="${formUrl}" target="_blank" rel="noopener">Early access</a>
-              <a href="mailto:hello@lenticularlab.dev">Contact</a>
+              <a href="mailto:${contactEmail}">Contact</a>
             </nav>
           </div>
           <div class="container footer__bottom">
