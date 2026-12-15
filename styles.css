@@ -493,6 +493,10 @@ h1, h2, h3 { font-family: var(--font-heading); font-weight: 500; }
 .page-hero--home .container { position: relative; }
 .hero__cta--center { justify-content: center; margin-top: 32px; }
 
+/* ===================== 404 ===================== */
+.page-hero--404 { padding: 120px 0 140px; }
+@media (max-width: 720px) { .page-hero--404 { padding: 80px 0 96px; } }
+
 /* ===================== Team ===================== */
 .team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .member {

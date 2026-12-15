@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- GitHub Pages serves this file for any missing URL, however deep, so
+         every relative path (here and in layout.js) must resolve from the root. -->
+    <base href="/" />
+    <title>Interleave Lab &vert; Page not found</title>
+    <meta name="robots" content="noindex" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="assets/images/brand/svg/favicon.svg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ===== Navigation (shared, see layout.js) ===== -->
+    <site-header></site-header>
+
+    <main>
+      <section class="page-hero page-hero--404">
+        <div class="container">
+          <span class="eyebrow">Error 404</span>
+          <h1>This page is <span class="grad">out of order</span></h1>
+          <p>
+            We couldn't find the page you were looking for. It may have moved,
+            or the link might be wrong.
+          </p>
+          <div class="hero__cta hero__cta--center">
+            <a href="/" class="btn btn--primary btn--lg">Back to home</a>
+            <a href="index.html#idea" class="btn btn--ghost btn--lg"
+              >What we're building →</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer (shared, see layout.js) ===== -->
+    <site-footer></site-footer>
+
+    <script src="layout.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
