@@ -374,7 +374,7 @@ a { color: inherit; text-decoration: none; }
 .footer__inner { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 36px; }
 .footer__brand { text-align: center; }
 .footer__logo { height: 64px; width: 64px; display: block; margin: 0 auto 12px; }
-.footer__wordmark { display: block; font-family: "Outfit", "Inter", system-ui, sans-serif; font-weight: 500; font-size: 1.35rem; letter-spacing: -0.01em; color: var(--ink); margin-bottom: 12px; }
+.footer__banner { display: block; width: 220px; max-width: 100%; height: auto; margin: 0 auto 14px; }
 .footer__brand p { color: var(--muted); font-size: 0.95rem; max-width: 24em; margin-left: auto; margin-right: auto; }
 .footer__col h4 { font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-2); margin-bottom: 16px; }
 .footer__col a { display: block; color: var(--muted); font-size: 0.95rem; padding: 5px 0; transition: color .15s var(--ease); }
