@@ -118,7 +118,7 @@ a { color: inherit; text-decoration: none; }
 .nav__inner { display: flex; align-items: center; gap: 24px; height: 70px; }
 .nav__brand { display: flex; align-items: center; gap: 10px; }
 .nav__logo { height: 36px; width: 36px; display: block; }
-.nav__wordmark { font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; color: var(--ink); white-space: nowrap; }
+.nav__wordmark { font-family: "Outfit", "Inter", system-ui, sans-serif; font-weight: 500; font-size: 1.15rem; letter-spacing: -0.01em; color: var(--ink); white-space: nowrap; }
 .nav__links { display: flex; gap: 28px; margin-left: 18px; }
 .nav__links a { color: var(--muted); font-size: 0.95rem; font-weight: 500; transition: color .15s var(--ease); }
 .nav__links a:hover { color: var(--ink); }
@@ -374,7 +374,7 @@ a { color: inherit; text-decoration: none; }
 .footer__inner { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 36px; }
 .footer__brand { text-align: center; }
 .footer__logo { height: 64px; width: 64px; display: block; margin: 0 auto 12px; }
-.footer__wordmark { display: block; font-weight: 800; font-size: 1.35rem; letter-spacing: -0.01em; color: var(--ink); margin-bottom: 12px; }
+.footer__wordmark { display: block; font-family: "Outfit", "Inter", system-ui, sans-serif; font-weight: 500; font-size: 1.35rem; letter-spacing: -0.01em; color: var(--ink); margin-bottom: 12px; }
 .footer__brand p { color: var(--muted); font-size: 0.95rem; max-width: 24em; margin-left: auto; margin-right: auto; }
 .footer__col h4 { font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-2); margin-bottom: 16px; }
 .footer__col a { display: block; color: var(--muted); font-size: 0.95rem; padding: 5px 0; transition: color .15s var(--ease); }
