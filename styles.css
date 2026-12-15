@@ -118,7 +118,8 @@ a { color: inherit; text-decoration: none; }
 .nav__inner { display: flex; align-items: center; gap: 24px; height: 70px; }
 .nav__brand { display: flex; align-items: center; gap: 10px; }
 .nav__logo { height: 36px; width: 36px; display: block; }
-.nav__wordmark { font-family: "Outfit", "Inter", system-ui, sans-serif; font-weight: 500; font-size: 1.15rem; letter-spacing: -0.01em; color: var(--ink); white-space: nowrap; }
+/* the leaves fill the top of the image, so lift it to center the letters, not the box */
+.nav__banner { display: block; height: 36px; width: auto; transform: translateY(-20%); }
 .nav__links { display: flex; gap: 28px; margin-left: 18px; }
 .nav__links a { color: var(--muted); font-size: 0.95rem; font-weight: 500; transition: color .15s var(--ease); }
 .nav__links a:hover { color: var(--ink); }

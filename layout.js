@@ -21,8 +21,7 @@
         <header class="nav" id="top">
           <div class="container nav__inner">
             <a href="${p}#top" class="nav__brand" aria-label="Interleave Lab home">
-              <img src="assets/images/brand/svg/interleave-lab-icon.svg" alt="" class="nav__logo" />
-              <span class="nav__wordmark">Interleave Lab</span>
+              <img src="assets/images/brand/svg/interleave-lab-wordmark-web-medium.svg" alt="" class="nav__banner" />
             </a>
             <nav class="nav__links" aria-label="Primary">
               <a href="${p}#idea">The idea</a>
