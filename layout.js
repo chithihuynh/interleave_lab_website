@@ -14,6 +14,10 @@
   var formUrl =
     "https://docs.google.com/forms/d/e/1FAIpQLScISpPWbZ0gmd2XmfxFgFyC6F3LislWAjSDbfSzM6in8OXQ1g/viewform?usp=dialog";
 
+  // TODO: replace with the Interleave Lab address once that inbox exists.
+  // This is still the old Lenticular Lab email.
+  var contactEmail = "hello@lenticularlab.dev";
+
   // ---- Header --------------------------------------------------------------
   class SiteHeader extends HTMLElement {
     connectedCallback() {
@@ -80,7 +84,7 @@
             <nav class="footer__col">
               <h4>Get in touch</h4>
               <a href="${formUrl}" target="_blank" rel="noopener">Early access</a>
-              <a href="mailto:hello@lenticularlab.dev">Contact</a>
+              <a href="mailto:${contactEmail}">Contact</a>
             </nav>
           </div>
           <div class="container footer__bottom">
