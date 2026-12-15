@@ -24,8 +24,11 @@
       this.innerHTML = `
         <header class="nav" id="top">
           <div class="container nav__inner">
-            <a href="${p}#top" class="nav__brand" aria-label="Interleave Lab home">
-              <img src="assets/images/brand/svg/interleave-lab-wordmark-web-medium.svg" alt="" class="nav__banner" />
+            <a href="/" class="nav__brand">
+              <picture>
+                <source media="(max-width: 399.98px)" srcset="assets/images/brand/svg/interleave-lab-icon.svg" />
+                <img src="assets/images/brand/svg/interleave-lab-wordmark-web-medium.svg" alt="Interleave Lab" class="nav__logo" />
+              </picture>
             </a>
             <nav class="nav__links" aria-label="Primary">
               <a href="${p}#idea">The idea</a>
@@ -72,8 +75,7 @@
         <footer class="footer" id="docs">
           <div class="container footer__inner">
             <div class="footer__brand">
-              <img src="assets/images/brand/svg/interleave-lab-icon.svg" alt="" class="footer__logo" />
-              <span class="footer__wordmark">Interleave Lab</span>
+              <img src="assets/images/brand/svg/interleave-lab-wordmark-web-medium-mono.svg" alt="Interleave Lab" class="footer__logo" />
               <p>An early-stage idea: precise reasoning about the orderings your tests miss.</p>
             </div>
             <nav class="footer__col">
